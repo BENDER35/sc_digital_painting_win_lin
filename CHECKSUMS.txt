@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+f3c4aaeb6e31e96fee8e211b3caea470399e4602c255c3e22811e8e1bcac7cfd  sc_digital_painting_win_lin_v1.0.0.zip
+eedfe298e75e5c0721a90da716d491fe57ea0755dab44ea0c83d7b80c11ba43f  install_digital_painting.ps1
